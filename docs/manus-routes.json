@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Dr. Vicki's Tech Talk"},{"path":"/about","title":"About Dr. Vicki"},{"path":"/post/:slug","title":"Blog article"}]}

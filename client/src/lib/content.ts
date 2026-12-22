@@ -1,4 +1,5 @@
 import { skillspherePosts } from "./skillsphere-posts";
+import { githubRepositoriesPost } from "./github-repositories-post";
 
 export type ArticleBlock =
   | { type: "paragraph"; text: string }
@@ -54,6 +55,11 @@ export const siteAssets = {
 };
 
 export const articles: Article[] = [
+  {
+    ...githubRepositoriesPost,
+    image: assetUrl("github-ai-toolkit.jpg", "/manus-storage/public/github-ai-toolkit_cd0e1fc1.jpg"),
+    imageAlt: "Original editorial illustration of a navy open-source toolbox containing code branches, document pages, a browser window, and a local computing device",
+  },
   ...skillspherePosts,
   {
     slug: "the-real-cost-of-a-click-understanding-data-centers",
