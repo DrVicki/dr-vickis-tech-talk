@@ -12,6 +12,8 @@ The AI-agent post uses an isolated `AgentArchitectureExplorer` component before 
 
 Preserve the established editorial-publication visual identity: deep navy, cream paper, cyan accents, generous reading space, strong display headlines, and textured original cover illustrations. Keep responsive card aspect ratios to avoid image-loading layout shifts. Writing is practical, clear, and grounded in source documentation, without unsupported experience claims or promotional hype.
 
+A compact homepage learning callout at `#skillsphere` links to SkillSphere Workforce Skills Development. The same external destination appears in the shared footer on every page. Both links preserve the blog tab, use safe new-tab attributes, and identify the new-tab behavior accessibly. Existing header navigation and retired SkillSphere source-post links remain unchanged.
+
 ## Routes and assets
 
 Primary routes are `/`, `/about`, and `/post/:slug`, declared in `client/public/manus-routes.json`. Existing Wouter routing and hash scrolling remain intact. Public media uses stable Manus Storage paths on Manus deployment and `BASE_URL`-aware repository-local `assets/media` paths on GitHub Pages. Store new optimized cover media in `pages-assets`, not large files in client/public.

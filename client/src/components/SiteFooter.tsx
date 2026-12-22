@@ -23,6 +23,7 @@ export default function SiteFooter() {
               <a href={sectionHref("latest")} className="footer-link">Latest notes</a>
               <a href={sectionHref("topics")} className="footer-link">Browse topics</a>
               <Link href="/about" className="footer-link">About Dr. Vicki</Link>
+              <a href="https://myskillsphere.com/" target="_blank" rel="noopener noreferrer" className="footer-link flex items-start gap-2">SkillSphere Workforce Skills Development <ArrowUpRight className="mt-1 h-3.5 w-3.5 shrink-0" aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a>
             </div>
           </div>
           <div>

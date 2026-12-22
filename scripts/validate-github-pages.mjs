@@ -106,6 +106,7 @@ if (!bundle.includes("formula-challenge")) errors.push("Production bundle is mis
 if (!bundle.includes("Copy formula") || !bundle.includes("Copy prompt")) errors.push("Production bundle is missing formula or prompt copy controls");
 if (!bundle.includes("api.github.com/repos/DrVicki/dr-vickis-tech-talk/issues")) errors.push("Production bundle is missing the public solution feed");
 if (!bundle.includes("Have a tech question? Send it my way.") || !bundle.includes("mailto:vicki.bealman@devry.edu")) errors.push("Production bundle is missing the public Contact Me section");
+if (!bundle.includes("https://myskillsphere.com/") || !bundle.includes("SkillSphere Workforce Skills Development") || !bundle.includes("Visit SkillSphere")) errors.push("Production bundle is missing the SkillSphere workforce learning callout or footer link");
 if (!rssXml.includes('<?xml-stylesheet type="text/xsl" href="rss.xsl?v=reader-toolkit"?>')) errors.push("RSS feed is missing its versioned browser stylesheet");
 if (!rssXsl.includes("This is an RSS feed") || !rssXsl.includes('<xsl:for-each select="item">')) errors.push("RSS stylesheet is missing the feed explanation or article renderer");
 if (!rssXsl.includes("Subscribe in Feedly") || !rssXsl.includes("feedly.com/i/subscription/feed/")) errors.push("RSS stylesheet is missing the Feedly subscription button");

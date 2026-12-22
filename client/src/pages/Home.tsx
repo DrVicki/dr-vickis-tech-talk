@@ -77,6 +77,21 @@ export default function Home() {
           </div>
         </section>
 
+        <section id="skillsphere" className="scroll-mt-24 border-b border-[#132841]/12 bg-[#fffaf1]">
+          <div className="container py-8 sm:py-10">
+            <div className="grid items-center gap-6 rounded-[24px] border border-[#315f95]/20 bg-[#eaf1f5] p-6 sm:p-8 lg:grid-cols-[1fr_auto]">
+              <div>
+                <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#315f95]">Put your curiosity to work</p>
+                <h2 className="mt-3 font-display text-3xl font-medium leading-tight tracking-[-0.02em] sm:text-4xl">SkillSphere Workforce Skills Development</h2>
+                <p className="mt-3 max-w-2xl text-sm leading-7 text-[#536073]">Explore hands-on learning in AI, Python, and practical workplace skills on SkillSphere.</p>
+              </div>
+              <a href="https://myskillsphere.com/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#071a2e] px-6 py-3 text-sm font-bold text-[#f8f3e8] transition hover:bg-[#173d68] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#315f95]">
+                Visit SkillSphere <ArrowUpRight className="h-4 w-4" aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
         <section className="container py-20 sm:py-28">
           <div className="mb-10 flex items-end justify-between gap-5">
             <div>

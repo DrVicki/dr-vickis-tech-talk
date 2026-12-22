@@ -6,6 +6,8 @@ Maintain Dr. Vicki's Tech Talk as a responsive, public technology blog using the
 
 Articles are available through homepage cards, category filters, search, direct routes, and RSS. Keep syntax highlighting, copy controls, social sharing, Excel downloads, the public formula challenge, and the Data Centers Virtual Field Trip course link intact. Keep Contact Me accessible on desktop/mobile navigation, homepage, footer, and the readable RSS page. RSS remains valid XML with its existing reader toolkit and versioned stylesheet.
 
+Provide a visible “SkillSphere Workforce Skills Development” learning-resource link to `https://myskillsphere.com/` in a homepage callout and the site-wide footer. The homepage callout focuses on hands-on learning in AI, Python, and workplace skills without adding price or promotion claims. Open the external resource in a new tab with safe link attributes and accessible wording. Preserve the existing desktop/mobile navigation, and do not restore links to retired SkillSphere blog-post URLs.
+
 ## Source-informed technology guides
 
 Preserve the original post informed by The Explainer's supplied Medium article, “10 GitHub Repositories That Are Actually Worth Your Time (And They're Free),” published November 27, 2026. Its ten projects are LLMLingua, Repomix, MarkItDown, Browser Use, Awesome MCP Servers, Awesome Selfhosted, llama.cpp, Reverse Engineer Anything, Caveman, and Awesome. Keep its original artwork, comparison table, first experiments, source attribution, and copy-ready review prompt.
