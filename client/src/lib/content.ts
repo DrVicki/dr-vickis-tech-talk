@@ -1,6 +1,7 @@
 import { skillspherePosts } from "./skillsphere-posts";
 import { githubRepositoriesPost } from "./github-repositories-post";
 import { developerToolsPost } from "./developer-tools-post";
+import { thirtyAgentsPost } from "./thirty-agents-post";
 
 export type ArticleBlock =
   | { type: "paragraph"; text: string }
@@ -56,6 +57,11 @@ export const siteAssets = {
 };
 
 export const articles: Article[] = [
+  {
+    ...thirtyAgentsPost,
+    image: assetUrl("thirty-agent-architectures.jpg", "/manus-storage/public/thirty-agent-architectures_54c2c46e.jpg"),
+    imageAlt: "Fareed Khan’s original overview of thirty AI-agent architectures, arranged into six visual themes; the interactive atlas follows the repository’s eight chapter parts",
+  },
   {
     ...developerToolsPost,
     image: assetUrl("free-developer-tools.jpg", "/manus-storage/public/free-developer-tools_06fa1391.jpg"),

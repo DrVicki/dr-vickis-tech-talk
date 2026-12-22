@@ -6,6 +6,8 @@ Static, client-only React 19 and TypeScript publication built with Vite, Tailwin
 
 `client/src/lib/content.ts` owns the ordered article list and shared content types. `skillsphere-posts.ts` preserves imported posts. The first article drives the homepage feature. Shared article rendering lives in `ArticlePage.tsx`; homepage cards and header search consume the same content. RSS is static XML styled by the existing XSL reader page.
 
+The AI-agent post uses an isolated `AgentArchitectureExplorer` component before the narrow reading column. A typed source-data module owns thirty deterministic records, the eight repository chapter parts, pure filtering, and verdict counts. The explorer adds accessible filters, outcome-chart buttons, project selection, and a single native video player that starts paused. A dialog displays the completed static diagram at reading size. No model execution, backend, or new paid dependency is required. Source GIFs are faithfully converted to H.264 MP4 files at their original dimensions, with first-frame JPEG posters and a retained MIT notice. Only the selected video is loaded; media uses the existing dual-target path convention. The attributed source overview remains uncropped and uses its original six visual themes, distinguished from the chapter-part filters.
+
 ## Design and voice
 
 Preserve the established editorial-publication visual identity: deep navy, cream paper, cyan accents, generous reading space, strong display headlines, and textured original cover illustrations. Keep responsive card aspect ratios to avoid image-loading layout shifts. Writing is practical, clear, and grounded in source documentation, without unsupported experience claims or promotional hype.

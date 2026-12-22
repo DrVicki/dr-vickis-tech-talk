@@ -12,6 +12,10 @@ const required = [
   "rss.xsl",
   "about/index.html",
   "manus-routes.json",
+  "post/30-ai-agent-projects-interactive-atlas/index.html",
+  "assets/media/thirty-agent-architectures.jpg",
+  "assets/media/agent-atlas/LICENSE-Fareed-Khan.txt",
+  "assets/media/agent-atlas/SOURCE-ATTRIBUTION.md",
   "post/10-free-developer-tools-worth-trying/index.html",
   "assets/media/free-developer-tools.jpg",
   "post/10-github-repositories-for-a-smarter-ai-workflow/index.html",
@@ -69,13 +73,27 @@ if (!indexHtml.includes("/dr-vickis-tech-talk/assets/")) errors.push("index.html
 if (!fallbackHtml.includes("/dr-vickis-tech-talk/assets/")) errors.push("404.html is missing the project-aware asset base");
 if (indexHtml.includes("/manus-storage/")) errors.push("index.html still references Manus-only storage");
 if (fallbackHtml.includes("/manus-storage/")) errors.push("404.html still references Manus-only storage");
-if (media.filter((file) => file.endsWith(".jpg")).length !== 14) errors.push("Expected fourteen optimized cover images");
+if (media.filter((file) => file.endsWith(".jpg")).length !== 15) errors.push("Expected fifteen optimized cover images");
+const agentAtlasSlug = "30-ai-agent-projects-interactive-atlas";
+if (!bundle.includes(agentAtlasSlug) || !rssXml.includes(agentAtlasSlug)) errors.push("Missing interactive AI-agent article in site or RSS");
+if (!bundle.includes("ad3c4eff6407") || !bundle.includes("FareedKhan-dev/thirty-agents")) errors.push("AI-agent article is missing original source attribution");
+if (!bundle.includes("agent-atlas") || !bundle.includes("Enlarge diagram")) errors.push("Production bundle is missing the interactive diagram explorer");
+const atlasMedia = await readdir(path.join(docs, "assets", "media", "agent-atlas"));
+if (atlasMedia.filter((file) => file.endsWith(".mp4")).length !== 30) errors.push("Expected thirty source architecture videos");
+if (atlasMedia.filter((file) => file.endsWith(".jpg")).length !== 30) errors.push("Expected thirty completed source diagram posters");
+for (let number = 1; number <= 30; number += 1) {
+  const prefix = `${String(number).padStart(2, "0")}-`;
+  const video = atlasMedia.find((file) => file.startsWith(prefix) && file.endsWith(".mp4"));
+  if (!video || !atlasMedia.includes(video.replace(/\.mp4$/, ".jpg"))) errors.push(`Missing paired source media for chapter ${number}`);
+}
+const atlasLicense = await readFile(path.join(docs, "assets", "media", "agent-atlas", "LICENSE-Fareed-Khan.txt"), "utf8");
+if (!atlasLicense.includes("Copyright (c) 2026 Fareed Khan") || !atlasLicense.includes("Permission is hereby granted")) errors.push("Copied source media is missing its MIT notice");
 const developerToolsSlug = "10-free-developer-tools-worth-trying";
 if (!bundle.includes(developerToolsSlug) || !rssXml.includes(developerToolsSlug)) errors.push("Missing developer-tools post in site or RSS");
 if (!bundle.includes("77f84d3b52ca")) errors.push("Developer-tools post is missing its Medium inspiration link");
 const repositorySlug = "10-github-repositories-for-a-smarter-ai-workflow";
 if (!bundle.includes(repositorySlug) || !rssXml.includes(repositorySlug)) errors.push("Missing repository post in site or RSS");
-if ((rssXml.match(/<item>/g) ?? []).length !== 13) errors.push("Expected thirteen RSS items");
+if ((rssXml.match(/<item>/g) ?? []).length !== 14) errors.push("Expected fourteen RSS items");
 if (!bundle.includes("a7c5bbca840f")) errors.push("Repository post is missing its Medium inspiration link");
 const manifest = JSON.parse(await readFile(path.join(docs, "manus-routes.json"), "utf8"));
 if (!manifest.routes.some((route) => route.path === "/post/:slug")) errors.push("Route manifest is missing article routes");

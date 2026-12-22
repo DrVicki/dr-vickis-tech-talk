@@ -29,9 +29,11 @@ import "prismjs/components/prism-bash";
 import { articles, type ArticleBlock } from "@/lib/content";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import AgentArchitectureExplorer from "@/components/AgentArchitectureExplorer";
 
 const EXCEL_ARTICLE_SLUG = "working-with-excel-data-without-formulas";
 const FORMULA_ARTICLE_SLUG = "how-to-let-ai-write-excel-formulas-for-you";
+const AGENT_ATLAS_SLUG = "30-ai-agent-projects-interactive-atlas";
 
 const downloadUrl = (fileName: string, storagePath: string) =>
   import.meta.env.VITE_USE_LOCAL_ASSETS === "true"
@@ -885,6 +887,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
   const hasExcelToolkit = article.slug === EXCEL_ARTICLE_SLUG;
   const hasFormulaToolkit = article.slug === FORMULA_ARTICLE_SLUG;
   const hasDownloadToolkit = hasExcelToolkit || hasFormulaToolkit;
+  const hasAgentAtlas = article.slug === AGENT_ATLAS_SLUG;
 
   return (
     <div className="min-h-screen bg-[#f8f3e8] text-[#071a2e]">
@@ -897,6 +900,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#ff6048]">{article.category}</p>
               <h1 className="mt-6 font-display text-[clamp(3.2rem,7vw,6.8rem)] font-medium leading-[0.9] tracking-[-0.05em]">{article.title}</h1>
               <p className="mx-auto mt-7 max-w-2xl text-base leading-7 text-[#627086] sm:text-lg">{article.dek}</p>
+              {hasAgentAtlas && <a href="#agent-atlas" className="mt-6 inline-flex rounded-full bg-[#071a2e] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#315f95] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#315f95]">Jump to the interactive atlas</a>}
               <div className="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-semibold text-[#627086]">
                 <span>By Dr. Vicki</span><span className="h-1 w-1 rounded-full bg-[#ff6048]" /><span>{article.date}</span><span className="h-1 w-1 rounded-full bg-[#ff6048]" /><span className="flex items-center gap-1.5"><Clock className="h-3.5 w-3.5" /> {article.readTime}</span>
               </div>
@@ -906,14 +910,18 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         </header>
 
         <div className="container py-8 sm:py-12">
-          <img src={article.image} alt={article.imageAlt} className="aspect-[16/8.5] w-full rounded-[26px] object-cover shadow-[0_30px_80px_rgba(7,26,46,.15)]" />
+          <img src={article.image} alt={article.imageAlt} className={`${hasAgentAtlas ? "aspect-[1280/1080] max-h-[620px] bg-white object-contain" : "aspect-[16/8.5] object-cover"} w-full rounded-[26px] shadow-[0_30px_80px_rgba(7,26,46,.15)]`} />
+          {hasAgentAtlas && <p className="mt-4 text-center text-xs leading-6 text-[#627086]">Original overview artwork by <a href="https://github.com/FareedKhan-dev/thirty-agents" target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-4">Fareed Khan</a>. The cover uses six visual themes; the explorer follows the repository’s eight chapter parts.</p>}
         </div>
+
+        {hasAgentAtlas && <div className="container pb-8"><AgentArchitectureExplorer /></div>}
 
         <article className="container grid gap-10 pb-24 pt-10 lg:grid-cols-[180px_minmax(0,700px)_180px] lg:justify-center lg:pt-16">
           <aside className="hidden lg:block">
             <div className="sticky top-28 max-h-[calc(100vh-9rem)] overflow-y-auto pr-3">
               <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#7b8796]">In this note</p>
               <ol className="mt-5 space-y-4 border-l border-[#132841]/15 pl-4 text-xs font-semibold leading-5 text-[#627086]">
+                {hasAgentAtlas && <li><a href="#agent-atlas" className="font-bold text-[#315f95] transition hover:text-[#ff6048]">Interactive agent atlas</a></li>}
                 {article.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index + 1}`} className="transition hover:text-[#315f95]">{section.heading}</a></li>)}
                 {hasFormulaToolkit && <li><a href="#formula-challenge" className="font-bold text-[#ff6048] transition hover:text-[#315f95]">Reader formula challenge</a></li>}
                 {hasDownloadToolkit && <li><a href="#downloads" className="font-bold text-[#315f95] transition hover:text-[#ff6048]">Download the toolkit</a></li>}

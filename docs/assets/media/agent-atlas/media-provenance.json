@@ -1,0 +1,277 @@
+{
+  "source": "https://github.com/FareedKhan-dev/thirty-agents",
+  "revision": "8e681bacb117101d347eee69de1596be0e5c2b76",
+  "transform": "Original GIF to H.264 MP4; completed first-frame JPEG; no crop or new model runs",
+  "diagrams": [
+    {
+      "name": "01-router",
+      "sourceDuration": 27.5,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 27.5
+    },
+    {
+      "name": "02-chain",
+      "sourceDuration": 27.5,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 27.5
+    },
+    {
+      "name": "03-workers",
+      "sourceDuration": 27.5,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 27.5
+    },
+    {
+      "name": "04-jury",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "05-rules",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "06-sql",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "07-codemode",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "08-toolsearch",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "09-planner",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "10-solver",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "11-computer",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "12-grader",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "13-review",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "14-tests",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "15-migrate",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "16-repro",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "17-rag",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "18-graph",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "19-wide",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "20-scribe",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "21-handoff",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "22-tutor",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "23-negotiate",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "24-memory",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "25-advisor",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "26-isolation",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "27-gateway",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "28-guardrail",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "29-rca",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    },
+    {
+      "name": "30-watch",
+      "sourceDuration": 26.0,
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "videoDuration": 26.0
+    }
+  ]
+}
