@@ -12,6 +12,8 @@ const required = [
   "rss.xsl",
   "about/index.html",
   "manus-routes.json",
+  "post/10-free-developer-tools-worth-trying/index.html",
+  "assets/media/free-developer-tools.jpg",
   "post/10-github-repositories-for-a-smarter-ai-workflow/index.html",
   "assets/media/github-ai-toolkit.jpg",
   "post/the-ai-advantage-learning-ai-for-todays-workforce/index.html",
@@ -67,10 +69,13 @@ if (!indexHtml.includes("/dr-vickis-tech-talk/assets/")) errors.push("index.html
 if (!fallbackHtml.includes("/dr-vickis-tech-talk/assets/")) errors.push("404.html is missing the project-aware asset base");
 if (indexHtml.includes("/manus-storage/")) errors.push("index.html still references Manus-only storage");
 if (fallbackHtml.includes("/manus-storage/")) errors.push("404.html still references Manus-only storage");
-if (media.filter((file) => file.endsWith(".jpg")).length !== 13) errors.push("Expected thirteen optimized cover images");
+if (media.filter((file) => file.endsWith(".jpg")).length !== 14) errors.push("Expected fourteen optimized cover images");
+const developerToolsSlug = "10-free-developer-tools-worth-trying";
+if (!bundle.includes(developerToolsSlug) || !rssXml.includes(developerToolsSlug)) errors.push("Missing developer-tools post in site or RSS");
+if (!bundle.includes("77f84d3b52ca")) errors.push("Developer-tools post is missing its Medium inspiration link");
 const repositorySlug = "10-github-repositories-for-a-smarter-ai-workflow";
 if (!bundle.includes(repositorySlug) || !rssXml.includes(repositorySlug)) errors.push("Missing repository post in site or RSS");
-if ((rssXml.match(/<item>/g) ?? []).length !== 12) errors.push("Expected twelve RSS items");
+if ((rssXml.match(/<item>/g) ?? []).length !== 13) errors.push("Expected thirteen RSS items");
 if (!bundle.includes("a7c5bbca840f")) errors.push("Repository post is missing its Medium inspiration link");
 const manifest = JSON.parse(await readFile(path.join(docs, "manus-routes.json"), "utf8"));
 if (!manifest.routes.some((route) => route.path === "/post/:slug")) errors.push("Route manifest is missing article routes");

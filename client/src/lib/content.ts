@@ -1,5 +1,6 @@
 import { skillspherePosts } from "./skillsphere-posts";
 import { githubRepositoriesPost } from "./github-repositories-post";
+import { developerToolsPost } from "./developer-tools-post";
 
 export type ArticleBlock =
   | { type: "paragraph"; text: string }
@@ -55,6 +56,11 @@ export const siteAssets = {
 };
 
 export const articles: Article[] = [
+  {
+    ...developerToolsPost,
+    image: assetUrl("free-developer-tools.jpg", "/manus-storage/public/free-developer-tools_06fa1391.jpg"),
+    imageAlt: "Original editorial illustration of a developer workbench with a laptop, API testing panel, planning notebook, film strip, server, and analytics tools",
+  },
   {
     ...githubRepositoriesPost,
     image: assetUrl("github-ai-toolkit.jpg", "/manus-storage/public/github-ai-toolkit_cd0e1fc1.jpg"),

@@ -22,6 +22,7 @@ const pagesHero = `${projectPath}assets/media/hero-editorial.jpg`;
 const indexHtml = (await readFile(indexPath, "utf8")).replaceAll(storageHero, pagesHero);
 const routeEntries = [
   "about",
+  "post/10-free-developer-tools-worth-trying",
   "post/10-github-repositories-for-a-smarter-ai-workflow",
   "post/the-ai-advantage-learning-ai-for-todays-workforce",
   "post/beyond-the-resume-build-a-living-digital-portfolio",
